@@ -1,9 +1,8 @@
 ---
 layout: default
 title: Research Projects
-theme: jekyll-theme-minimal
 permalink: /research/
-
+theme: jekyll-theme-minimal
 ---
 [About the BLISS Lab](https://blisslab.science/about) · [Current Projects](https://blisslab.science/research) · [Earn Extra Credit Here](https://blisslab.science/participate)
 ---
