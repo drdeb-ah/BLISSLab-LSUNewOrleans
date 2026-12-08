@@ -1,4 +1,5 @@
 ---
+layout: default
 title: Student Research Participation | BLISS Lab
 permalink: /participate/
 ---
