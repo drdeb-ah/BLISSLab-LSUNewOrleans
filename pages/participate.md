@@ -4,7 +4,7 @@ title: Student Research Participation | BLISS Lab
 permalink: /participate/
 ---
 ---
-[Take me Home](#about.md) · [Show me Current Projects](#research.md) · [Earn Extra Credit Here](#participate.md)
+[Take me Home]('/about/') · [Show me Current Projects]('/research/' ) · [Earn Extra Credit Here]('/participate/')
 ---
 
 # Earn Extra Credit by Taking Part in Research Happening in the BLISS Lab
