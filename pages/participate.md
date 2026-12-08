@@ -2,6 +2,7 @@
 layout: default
 title: Student Research Participation | BLISS Lab
 permalink: /participate/
+theme: jekyll-theme-minimal
 ---
 ---
 [About the BLISS Lab](https://blisslab.science/about) · [Current Projects](https://blisslab.science/research) · [Earn Extra Credit Here](https://blisslab.science/participate)
