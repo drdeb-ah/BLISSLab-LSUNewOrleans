@@ -9,19 +9,18 @@ title: Research Projects
  
 Answering Tina Turner's Most Prescient Social Neuroscience Question: What's Love Got to Do With It?
  
-## Project Longevity in Aging
+## Project Live Forever
  
-Finding the Daft Punk Recipe to Living "Harder, Better, Faster," & Longer!
+Finding the Daft Punk's Recipe to Living "Harder, Better, Faster," & Longer!
  
 <object data="{{ '/NAM%20Study%20volunteer%20recruit%20version%201.pdf' | relative_url }}" type="application/pdf" width="100%" height="1000">
   <p>Your browser can't display the PDF here. <a href="{{ '/NAM%20Study%20volunteer%20recruit%20version%201.pdf' | relative_url }}">Open the study flyer (PDF)</a>.</p>
 </object>
  
 ## Project Pleasure Gloss
- 
+
 Exploring Lil' Mama Most Rewarding Query: What Makes the Pleasure Gloss Pop?
  
-## Project Perceptual Capacity
+## Project Burner 
  
-Stepping Stone-ing our way to Mind Melds the Star Trek way!
- 
+No we aren't headed to a desert to dance, instead we're taking note from Ellie Goulding and trying to find what lights the fire of Burn-Burn-Burn-Burnout. 
