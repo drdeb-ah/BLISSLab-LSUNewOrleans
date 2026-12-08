@@ -3,6 +3,9 @@ layout: default
 title: Research Projects
 permalink: /research/
 ---
+[Take me Home](#about.md) · [Show me Current Projects](#research.md) · [Earn Extra Credit Here](#participate.md)
+
+---
 
 # RESEARCH PROJECTS
  
