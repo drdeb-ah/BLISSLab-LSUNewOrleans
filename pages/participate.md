@@ -4,7 +4,7 @@ title: Student Research Participation | BLISS Lab
 permalink: /participate/
 ---
 ---
-[Take me Home]('/about/') · [Show me Current Projects]('/research/' ) · [Earn Extra Credit Here]('/participate/')
+[Take me Home]({{ '/' | relative_url }}) · [Show me Current Projects]({{ '/research.html' | relative_url }}) · [Earn Extra Credit Here]({{ '/participate/' | relative_url }})
 ---
 
 # Earn Extra Credit by Taking Part in Research Happening in the BLISS Lab
