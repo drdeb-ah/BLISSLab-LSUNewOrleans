@@ -7,7 +7,8 @@ permalink: /research/
 # RESEARCH PROJECTS
  
 ## Project ELIZA Effect
- 
+[!Answering Tina Turner's Most Prescient Social Neuroscience Question: What's Love Got to Do With It?]
+
 Answering Tina Turner's Most Prescient Social Neuroscience Question: What's Love Got to Do With It?
  
 ## Project Live Forever
