@@ -3,8 +3,7 @@ layout: default
 title: Research Projects
 permalink: /research/
 ---
-[Take me Home](#about.md) · [Show me Current Projects](#research.md) · [Earn Extra Credit Here](#participate.md)
-
+[About the BLISS Lab](https://blisslab.science/about) · [Current Projects](https://blisslab.science/research) · [Earn Extra Credit Here](https://blisslab.science/participate)
 ---
 
 # RESEARCH PROJECTS
