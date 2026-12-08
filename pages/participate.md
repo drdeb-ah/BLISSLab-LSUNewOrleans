@@ -3,6 +3,7 @@ layout: default
 title: Student Research Participation | BLISS Lab
 permalink: /participate/
 ---
+[Home]({{ '/' | relative_url }}) · [Research Projects]({{ '/research/' | relative_url }}) · [Take part in research]({{ '/participate/' | relative_url }})
 ---
  
 # Take part in research
