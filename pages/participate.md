@@ -3,13 +3,12 @@ layout: default
 title: Student Research Participation | BLISS Lab
 permalink: /participate/
 ---
-[Home]({{ '/' | relative_url }}) · [Research Projects]({{ '/research/' | relative_url }}) · [Take part in research]({{ '/participate/' | relative_url }})
 ---
- 
-# Take part in research
- 
-**BLISS Lab** · Department of Psychology, LSU New Orleans
- 
+# [Take me Home](#about.md) · [Show me Current Projects](#research.md) · [Earn Extra Credit Here](#participate.md)
+---
+
+# Earn Extra Credit by Taking Part in Research Happening in the BLISS Lab
+  
 Students at LSU New Orleans can sign up for studies run by the Social Cognition Lab, help advance research, and earn course credit.
  
 [Find a study](#open-studies) · [How credit works](#frequently-asked-questions) · [Contact](#contact)
