@@ -24,9 +24,10 @@ Charlie Weinstein
 Olivia Holland
 
 *Grad students:*
-Mya Scott
+Mya Scott (doctoral)
+Nicole de Camps Ferrero (master's)
 
 *Postdocs:* 
-Miguel Velasquez
+Miguel Velasquez, PhD
 
 #
