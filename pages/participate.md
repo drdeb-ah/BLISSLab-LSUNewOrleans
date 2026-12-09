@@ -29,8 +29,8 @@ Students at LSU New Orleans can sign up for studies run by the Social Cognition 
  
 | Study | What you'll do | Length | Credit or Absence Erased | Where | Eligibility | |
 |---|---|---|---|---|---|---|
-| **Project Burner** | A target detection task where you find the BOOP amongst the BEEPS | 60 min | 1.0 | RM 2074, Geology/Psychology Building | 18+ | [Sign up](https://example.com/replace-with-booking-link-1) |
-| **Project ELIZA Effect** | You and your Beau (human or AI) chat with EEG caps on | 45 min |  1.0 | RM 2074, Geology/Psychology Building | 18+, dating for at least 18-36 months| [Sign up](https://example.com/replace-with-booking-link-2) |
+| **Project Burner** | A target detection task where you find the BOOP amongst the BEEPS | 60 min | 1.0 | RM 2074, Geology/Psychology Building | 18+ | [Sign up](https://signup.blisslab.science) |
+| **Project ELIZA Effect** | You and your Beau (human or AI) chat with EEG caps on | 45 min |  1.0 | RM 2074, Geology/Psychology Building | 18+, dating for at least 18-36 months| [Sign up](https://signup.blisslab.science) |
  
 *No times that suit you? New sessions are added regularly, so check back soon.*
  
