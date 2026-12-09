@@ -8,12 +8,12 @@ theme: jekyll-theme-minimal
 [About the BLISS Lab](https://blisslab.science/about) · [Current Projects](https://blisslab.science/research) · [Earn Extra Credit Here](https://blisslab.science/participate)
 ---
 
-# Earn Extra Credit by Taking Part in Research Happening in the BLISS Lab
+# Earn Extra Credit by Taking Part in Research Studies in the BLISS Lab
   
-Students at LSU New Orleans can sign up for studies run by the Social Cognition Lab, help advance research, and earn course credit.
+Students at LSU New Orleans can sign up for studies run by the BLISS Lab, help advance research, and earn course credit.
  
 [Find a study](#open-studies) · [How credit works](#frequently-asked-questions) · [Contact](#contact)
- 
+
 ---
  
 ## How it works
