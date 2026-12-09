@@ -57,5 +57,5 @@ Your name, email and student ID are used only to schedule sessions and record co
  
 ## Contact
  
-Questions? Email [studentEC@blisslab.science](mailto:studentEC@blisslab.science).
+Questions? Email [studentEC@blisslab.science](mailto:extracredit@blisslab.science).
  
