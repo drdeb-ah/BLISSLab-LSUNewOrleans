@@ -15,6 +15,7 @@ Our Lore begins in deserts of Midland/Odessa where the BLISS lab first began...
 ## BLISS Lab Current Members:
 *Principal Investigator*
 **Deb Karhson, PhD**
+![Dr. Deb](./images/UNO Headshot Karhson_Debra (headtilt).jpg)
 
 *Lab Manager:*
 Charlie Weinstein
